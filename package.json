@@ -59,7 +59,7 @@
     "amphtml-validator": "1.0.35",
     "clean-css": "5.3.0",
     "eleventy": "^1.0.6",
-    "probe-image-size": "7.2.3"
+    "probe-image-size": "7.5.0"
   },
   "bugs": {
     "url": "https://github.com/ampproject/eleventy-plugin-amp/issues"
